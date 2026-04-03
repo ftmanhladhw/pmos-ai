@@ -58,9 +58,9 @@ No exceptions.
 
 | Client | Full Name |
 |---|---|
-| TRIF | Tata Rural Innovation Foundation |
-| VCF | Villgro Catalyst Foundation |
-| SSP | Samridh Social Pvt. Ltd. |
+| TRIF | Transform Rural India Foundation |
+| VCF | Vijayavahini Charitable Foundation |
+| SSP | Swayam Shikshan Prayog |
 
 ---
 
