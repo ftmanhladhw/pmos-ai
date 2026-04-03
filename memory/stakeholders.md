@@ -41,6 +41,7 @@
 ---
 
 ## 6. Product Analysts / Engineers
+**Key person:** Brahmjyot (Product Analyst)
 **Comms:** Structured. Specs and test plans in writing. Approval gates between steps.
 **Channel:** Feature Spec Generator output + QA Functional output → referenced in Bitrix
 
